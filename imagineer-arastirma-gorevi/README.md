@@ -22,9 +22,3 @@ Merhaba! Ben **Ceren Demirer**. Yapay zekâ, görüntü işleme ve bilgisayarlı
 
 Bu görev bir araştırma ve öğrenme çalışmasıdır. Kod yazılması veya model eğitilmesi zorunlu değildir. Yarışmaya ilişkin bilgiler resmî TEKNOFEST teknik şartnamesi ve yarışma sayfası temel alınarak; görüntü işleme açıklamaları ise OpenCV, Ultralytics ve scikit-learn dokümantasyonlarıyla desteklenerek hazırlanmıştır.
 
-## Teslim öncesi
-
-1. Hazırlayan bilgisinin doğru olduğunu kontrol et.
-2. Kaynak bağlantılarını açıp son bir kez kontrol et.
-3. Sistem şemasının temsili olduğunu ve yarışmanın resmî mimarisi olmadığını belirt.
-4. Dosyaları GitHub'a yükleyip en az üç anlamlı commit oluştur.
